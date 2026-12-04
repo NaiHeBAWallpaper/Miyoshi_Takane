@@ -1,3 +1,5 @@
+![Miyoshi Takane wallpaper preview](assets/loading.jpg)
+
 # Miyoshi Takane
 
 A Blue Archive web wallpaper for Wallpaper Engine.
