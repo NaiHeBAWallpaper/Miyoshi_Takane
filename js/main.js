@@ -438,6 +438,8 @@ function releasedMouse() {
 			const state = spineData.state;
 			const motion = state.setAnimation(1, 'PatEnd_01_M', false);
 			const expression = state.setAnimation(2, 'PatEnd_01_A', false);
+			motion.mixDuration = 0;
+			expression.mixDuration = 0;
 			state.addEmptyAnimation(1, 0.5, motion.animationEnd);
 			state.addEmptyAnimation(2, 0.5, expression.animationEnd);
 			headpatCooldown = setTimeout(() => {
